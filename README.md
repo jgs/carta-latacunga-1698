@@ -6,7 +6,7 @@ Lo contó él mismo en una carta que llegó a Sevilla siete meses después. All�
 
 ![Líneas de la carta que cuentan el rescate](imagenes/n120_compadre.jpg)
 
-**Vídeo:** [«Casi ya libre»](videos/latacunga-1698.mp4?raw=true) (4 min 2 s, narrado y con subtítulos).
+**Vídeo:** [«Casi ya libre»](videos/latacunga-1698.mp4?raw=true) (4 min 4 s, narrado y con subtítulos).
 
 **Por qué es un descubrimiento**
 
