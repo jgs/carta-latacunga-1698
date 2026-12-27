@@ -1,0 +1,6 @@
+generacion,nombre,padre_o_madre,nacimiento_o_bautismo,lugar,matrimonio,conyuge,fuente
+0,Mateo de la Escalera y Velasco,,1656-09-21,Lascuarre (Huesca),1680-01-20,Gabriela Muñoz,Lohmann II p. 75
+1,María Rosa de la Escalera,Mateo de la Escalera y Velasco,1687-01-01,Latacunga,1702-02-04,Gregorio Matheu y Villamayor,Lohmann II p. 75
+2,Gregorio Matheu y Escalera,María Rosa de la Escalera,1709-01-04,Latacunga,1730-11-12,María Ana de Aranda,Lohmann II p. 74; la fecha de boda sale de la ficha de su nieto
+3,Manuel Matheu y Aranda,Gregorio Matheu y Escalera,1743-06-18,Quito,1777-04-08,María Josefa Herrera,Lohmann II p. 74
+4,"Juan José Matheu, conde de Puñonrostro",Manuel Matheu y Aranda,1783-09-22,Quito,,,Lohmann II p. 73
